@@ -13,6 +13,13 @@ target/
 *.ipr
 .idea/
 
+bal.db/
+dumpA/
+dumpB/
+*.parquet
+_SUCCESS
+*.crc
+
 ### Eclipse ###
 .apt_generated
 .classpath
