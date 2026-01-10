@@ -1,0 +1,3 @@
+uid_adresse;cle_interop;commune_insee;commune_nom;commune_deleguee_insee;commune_deleguee_nom;voie_nom;lieudit_complement_nom;numero;suffixe;position;x;y;long;lat;cad_parcelles;source;date_der_maj;certification_commune
+1;interop1;75056;PARIS;;;RUE DE TEST;;;1;;48.8566;2.3522;2.3522;48.8566;;BAN;2026-01-10;1
+2;interop2;75056;PARIS;;;AVENUE DE TEST;;;2;;48.8570;2.3530;2.3530;48.8570;;BAN;2026-01-10;1
