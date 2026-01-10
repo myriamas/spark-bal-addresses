@@ -70,3 +70,5 @@ The `integration_test.sh` script simulates 50 days of daily integration and repo
 ## Screenshots/Results
 
 Please see the output in the console and the generated Parquet files in the output directories.
+You can also check the report of the project that contains all the details and outputs : spark.pdf
+
